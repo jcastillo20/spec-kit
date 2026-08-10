@@ -1,0 +1,117 @@
+schema_version: "1.0"
+
+preset:
+  id: "santander-banking"
+  name: "Gobierno bancario Santander"
+  version: "2.4.0"
+  description: "Constitución y conocimiento empresarial bancario para Santander Spring Boot y Arsenal"
+  author: "Juan Castillo"
+  repository: "https://github.com/github/spec-kit"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=0.14.4"
+
+integration_defaults:
+  copilot:
+    options: "--skills"
+
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-template.md"
+      description: "Constitución bancaria Santander portable"
+      replaces: "constitution-template"
+
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-template.md"
+      description: "Specification con contexto bancario obligatorio"
+      replaces: "spec-template"
+
+    - type: "template"
+      name: "plan-template"
+      file: "templates/plan-template.md"
+      description: "Plan con Constitution Check bancario obligatorio"
+      replaces: "plan-template"
+
+    - type: "template"
+      name: "tasks-template"
+      file: "templates/tasks-template.md"
+      description: "Tasks con controles constitucionales y pruebas obligatorias"
+      replaces: "tasks-template"
+
+    - type: "template"
+      name: "checklist-template"
+      file: "templates/checklist-template.md"
+      description: "Checklist compatible con gobierno bancario"
+      replaces: "checklist-template"
+
+    - type: "command"
+      name: "speckit.specify"
+      file: "commands/speckit.specify.md"
+      description: "Specify con precedencia constitucional bancaria"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.clarify"
+      file: "commands/speckit.clarify.md"
+      description: "Clarify con preguntas bancarias en español"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.plan"
+      file: "commands/speckit.plan.md"
+      description: "Plan con gates bancarios bloqueantes"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.tasks"
+      file: "commands/speckit.tasks.md"
+      description: "Tasks con controles y pruebas bancarias obligatorias"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.analyze"
+      file: "commands/speckit.analyze.md"
+      description: "Analyze con reporte constitucional en español"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.implement"
+      file: "commands/speckit.implement.md"
+      description: "Implement con preflight constitucional"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.checklist"
+      file: "commands/speckit.checklist.md"
+      description: "Checklist con cobertura constitucional"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.constitution"
+      file: "commands/speckit.constitution.md"
+      description: "Constitution protegido por gobierno bancario"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.converge"
+      file: "commands/speckit.converge.md"
+      description: "Converge con brechas constitucionales"
+      strategy: "wrap"
+
+    - type: "command"
+      name: "speckit.taskstoissues"
+      file: "commands/speckit.taskstoissues.md"
+      description: "Tasks to Issues con contenido en español"
+      strategy: "wrap"
+
+
+tags:
+  - "banking"
+  - "santander"
+  - "arsenal"
+  - "governance"
+  - "compliance"
